@@ -12,7 +12,7 @@ $$
 \\begin{align}
 a_{1,1} &= r + \\mu_{0,1} + \\mu_{0,2},\\\\
 a_{1,2} &= -\\mu_{0,1}.
-\\end{align}\\right.
+\\end{align}\\right\\}
 \\end{array}
 $$
 ##
